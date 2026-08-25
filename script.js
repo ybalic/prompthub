@@ -6,7 +6,7 @@ const prompts = [
     id: 1,
     title: "Extrair / Pose",
     icon: "🎭",
-    image: "imagens/extrair-pose.png",
+    image: "./imagens/extrair-pose.png",
     category: "Extração",
     badge: null,
     isBest: false,
@@ -19,7 +19,7 @@ const prompts = [
     id: 2,
     title: "Criar Cena (com JSON)",
     icon: "🎬",
-    image: "imagens/criar-cena-json.png",
+    image: "./imagens/criar-cena-json.png",
     category: "Cena",
     badge: null,
     isBest: false,
@@ -76,7 +76,7 @@ const prompts = [
     id: 3,
     title: "The Best — Referência",
     icon: "⭐",
-    image: "imagens/the best.png",
+    image: "./imagens/the-best.png",
     category: "Referência",
     badge: "BEST",
     isBest: true,
@@ -105,7 +105,7 @@ no emojis, no text.`
     id: 4,
     title: "Gerar em JSON",
     icon: "📦",
-    image: "imagens/criar json.png",
+    image: "./imagens/criar-json.png",
     category: "Extração",
     badge: null,
     isBest: false,
@@ -138,7 +138,7 @@ no emojis, no text.`
     id: 5,
     title: "Upscale Fiel",
     icon: "🔍",
-    image: "imagens/upsecale.png",
+    image: "./imagens/upscale.png",
     category: "Upscale",
     badge: null,
     isBest: false,
@@ -172,7 +172,7 @@ no emojis, no text.`
     id: 6,
     title: "Troca de Pose",
     icon: "🔄",
-    image: "imagens/troca de pose.png",
+    image: "./imagens/troca-de-pose.png",
     category: "Pose",
     badge: null,
     isBest: false,
@@ -226,7 +226,7 @@ Generate a new image description that looks like:
     id: 7,
     title: "Colagem Facial",
     icon: "🧩",
-    image: "imagens/colagem facial.png",
+    image: "./imagens/colagem-facial.png",
     category: "Identidade",
     badge: null,
     isBest: false,
@@ -275,7 +275,7 @@ Output only the final image descriptions/prompts. Language: English only.`
     id: 8,
     title: "Novas Cenas",
     icon: "🌟",
-    image: "imagens/novas cenas.png",
+    image: "./imagens/novas-cenas.png",
     category: "Cena",
     badge: null,
     isBest: false,
@@ -310,7 +310,7 @@ Output only the final image descriptions/prompts. Language: English only.`
     id: 9,
     title: "Extração de Roupa (JSON)",
     icon: "👗",
-    image: "imagens/extração de roupas.png",
+    image: "./imagens/extracao-de-roupas.png",
     category: "Extração",
     badge: null,
     isBest: false,
@@ -384,7 +384,7 @@ Return ONLY valid JSON following this schema exactly:
     id: 10,
     title: "Poses com Produto",
     icon: "🛍️",
-    image: "imagens/poses com o produto.png",
+    image: "./imagens/poses-com-produto.png",
     category: "Produto",
     badge: null,
     isBest: false,
@@ -439,7 +439,7 @@ Return ONLY valid JSON following this schema exactly:
     id: 11,
     title: "Zoom / Restaura 4K",
     icon: "🔎",
-    image: "imagens/restaura 4k.jpg",
+    image: "./imagens/restaura-4k.jpg",
     category: "Upscale",
     badge: null,
     isBest: false,
@@ -477,7 +477,7 @@ Return ONLY valid JSON following this schema exactly:
     id: 12,
     title: "Leitura de Cenário",
     icon: "🏠",
-    image: "imagens/leitura de cenario.png",
+    image: "./imagens/leitura-de-cenario.png",
     category: "Cena",
     badge: null,
     isBest: false,
@@ -516,6 +516,67 @@ Generate a complete JSON scene specification that represents:
 "This place could realistically exist in the home of a low-income Brazilian household."
 
 Return ONLY the JSON. No explanations. No markdown. No extra text.`
+  },
+  {
+    id: 13,
+    title: "Aumentar Seios",
+    icon: "👙",
+    image: "./imagens/miakalifa.jpg",
+    category: "Corpo",
+    badge: null,
+    isBest: false,
+    views: "1.9k",
+    copies: "740",
+    howTo: "Aumentar região dos seios e bustos. Define maior volume no tronco superior e busto com gravidade natural, mantendo a pose e o enquadramento da câmera preservados.",
+    prompt: `{
+  "task": "adjust_body_proportions",
+
+  "scope": {
+    "affected_area": "upper_torso_chest",
+    "exclusive": true
+  },
+
+  "objective": {
+    "description": "Define a fuller upper torso and bust structure as the primary visual identity. Facial accuracy is secondary at this stage.",
+    "intent": "body_identity_definition"
+  },
+
+  "body_adjustment_rules": {
+    "increase_chest_volume": true,
+    "increase_amount_visual": "high",
+    "maintain_natural_gravity": true,
+    "avoid_generic_slim_body": true,
+    "avoid_flat_chest": true
+  },
+
+  "constraints": {
+    "face_is_not_priority": true,
+    "pose_preserved": true,
+    "camera_preserved": true
+  }
+}`
+  },
+  {
+    id: 14,
+    title: "Aumentar Coxas e Glúteos",
+    icon: "🍑",
+    image: "./imagens/grandebu.jpg",
+    category: "Corpo",
+    badge: null,
+    isBest: false,
+    views: "1.7k",
+    copies: "620",
+    howTo: "Aumentar coxas e glúteos de forma proporcional e natural, preservando a anatomia original, pose, roupas, iluminação, perspectiva, sombras e fundo sem distorções.",
+    prompt: `{
+  "edit": {
+    "target": "glutes_and_thighs",
+    "increase_percentage": {
+      "glutes": 20,
+      "thighs": 15
+    },
+    "instructions": "Increase the volume of the glutes and thighs naturally and proportionally, preserving the original anatomy, pose, clothing, lighting, perspective, shadows, background, and overall realism. The enlargement should blend seamlessly with the existing body without distortion or artificial-looking contours."
+  }
+}`
   }
 ];
 
@@ -531,6 +592,7 @@ const categories = [
   { icon: "🧩", name: "Identidade", count: 1 },
   { icon: "👗", name: "Roupa",     count: 1 },
   { icon: "🛍️", name: "Produto",   count: 1 },
+  { icon: "👙", name: "Corpo",     count: 1 },
 ];
 
 /* =============================================
@@ -575,6 +637,11 @@ function renderAllCards() {
   grid.innerHTML = '';
   prompts.forEach(p => grid.insertAdjacentHTML('beforeend', createCard(p)));
   bindCardKeys();
+
+  const seeAll = document.querySelector('.see-all');
+  if (seeAll) {
+    seeAll.textContent = `${prompts.length} disponíveis →`;
+  }
 }
 
 // Destaques: isBest + maiores visualizações
@@ -591,11 +658,12 @@ function renderDestaques() {
 function renderCats() {
   catGrid.innerHTML = '';
   categories.forEach(c => {
+    const count = prompts.filter(p => p.category === c.name).length || c.count || 0;
     catGrid.insertAdjacentHTML('beforeend', `
       <a href="#prompts" class="cat-card" onclick="filterByCategory('${c.name}')">
         <div class="cat-icon">${c.icon}</div>
         <div class="cat-name">${c.name}</div>
-        <div class="cat-count">${c.count} prompt${c.count > 1 ? 's' : ''}</div>
+        <div class="cat-count">${count} prompt${count > 1 ? 's' : ''}</div>
       </a>
     `);
   });
