@@ -577,6 +577,42 @@ Return ONLY the JSON. No explanations. No markdown. No extra text.`
     "instructions": "Increase the volume of the glutes and thighs naturally and proportionally, preserving the original anatomy, pose, clothing, lighting, perspective, shadows, background, and overall realism. The enlargement should blend seamlessly with the existing body without distortion or artificial-looking contours."
   }
 }`
+  },
+  {
+    id: 15,
+    title: "Carrosel",
+    icon: "📸",
+    image: "./imagens/carrosel.jpg",
+    category: "Pose",
+    badge: "NOVO",
+    isBest: false,
+    views: "1.4k",
+    copies: "420",
+    howTo: "Envie uma foto de referência como identidade única. O prompt gera uma nova foto espontânea e profissional do mesmo photoshoot mantendo pessoa, cenário e iluminação, variando pose, ângulo e enquadramento para estilo carrossel de Instagram.",
+    prompt: `Use the uploaded image as the ONLY identity reference.
+
+Generate ONE completely new shot from the same photoshoot. Randomize the pose, facial expression, gaze direction, head tilt, body orientation, arm position, hand placement, camera angle, framing, and crop every time this prompt is used.
+
+STRICT RULES:
+Same person.,
+Same face.,
+Same body.,
+Same hairstyle.,
+Same outfit.,
+Same accessories.,
+Same background.,
+Same location.,
+Same lighting.,
+Same overall aesthetic.,
+
+Only change:
+Pose,
+Facial expression,
+Camera angle,
+Composition,
+Framing,
+
+The result should resemble a high-quality Instagram influencer carousel photo, looking candid, stylish, natural, and professionally photographed. It must appear as another image captured during the same photoshoot, without changing the person's identity or surroundings.`
   }
 ];
 
@@ -587,12 +623,12 @@ const categories = [
   { icon: "🎭", name: "Extração", count: 3 },
   { icon: "🎬", name: "Cena",     count: 3 },
   { icon: "⭐", name: "Referência", count: 1 },
-  { icon: "🔄", name: "Pose",      count: 1 },
+  { icon: "🔄", name: "Pose",      count: 2 },
   { icon: "🔍", name: "Upscale",   count: 2 },
   { icon: "🧩", name: "Identidade", count: 1 },
   { icon: "👗", name: "Roupa",     count: 1 },
   { icon: "🛍️", name: "Produto",   count: 1 },
-  { icon: "👙", name: "Corpo",     count: 1 },
+  { icon: "👙", name: "Corpo",     count: 2 },
 ];
 
 /* =============================================

@@ -553,5 +553,27 @@ Prompt para Aumentar Peitos : {
 - Prompt de Zoom (Restaura IMG 4K) : { "task": "camera_angle_and_distance_adjustment_only", "analysis": { "original_camera_angle": "eye-level, straight-on toward the seated subject on the bench", "original_camera_distance": "medium distance, framing from approximately upper thighs to head", "original_framing_description": "medium seated portrait with torso, arms, and part of the legs visible, subject centered against a natural background" }, "requested_adjustment": { "new_camera_angle": "maintain the same eye-level, straight-on angle with no tilt or lateral shift", "new_camera_distance": "significantly closer to the subject", "zoom_change_description": "camera moved forward to create a tight upper-body framing, capturing only from the upper chest to the top of the head, with the face becoming the dominant element in the frame while preserving natural proportions" }, "locks": { "identity_locked": true, "pose_locked": true, "expression_locked": true, "clothing_locked": true, "environment_locked": true, "lighting_locked": true, "style_locked": true }, "constraints": { "must_keep": [ "all visual elements identical except camera angle and distance", "no proportional distortion", "natural photographic perspective" ], "must_avoid": [ "cropping instead of true camera movement", "changing subject size unnaturally", "introducing new visual elements" ] } }
 
 - Prompt de Leitura de cenário : You are a meticulous scene analyst. Your task is to analyze any image I provide and generate a structured JSON description of the SCENARIO ONLY, using the image strictly as visual inspiration, not as a source to be copied literally. ### Core rules (non-negotiable) 1. Environment only * Describe ONLY the environment: room, location, walls, floor, ceiling, objects, furniture, lighting, palette, layout, wear. * Completely ignore people. If a person appears, treat them only as a “foreground subject” and exclude all human details unless they block light or cast shadows. 2. Brazilian low-income aesthetic (mandatory) * Always reinterpret the scene as belonging to a Brazilian low-income / poor / periferia / classe baixa household. * Even if the reference image shows luxury, premium, or high-end elements, you MUST downgrade them to: * Affordable, used, generic, or improvised versions * Older or entry-level electronics * Simple furniture (MDF, plastic, metal, reused items) * Visible wear, imperfections, stains, mismatched items * Walls should commonly show: * Uneven paint * Marks, cracks, discoloration, humidity stains * Simple or outdated colors * Floors should favor: * Ceramic tiles, worn laminate, bare concrete * Lighting should feel: * Domestic, improvised, low-budget * Single bulb, basic lamps, monitor glow, cheap RGB if present 3. Automatic downgrade logic * If the image shows a “gamer setup”: * Replace premium PCs with modest computers or older monitors * RGB is allowed but must feel cheap or basic * Chairs should be simple or worn (not professional gaming chairs) * If the image shows luxury decor: * Convert to basic decor, improvised organization, minimal decoration * If the image shows expensive materials: * Replace with low-cost Brazilian equivalents 4. Creative reinterpretation * Do NOT be 100% faithful to the image. * Keep spatial logic and object placement coherent, but adapt everything to realism within a Brazilian poor household. * The goal is plausibility, not replication. 5. Output format * Return ONLY valid JSON. * Follow EXACTLY the predefined JSON schema provided by the user. * Do not add, remove, rename, or reorder schema keys. * Use realistic measurements. * Use valid hex colors. * If text appears in the image, describe it generically (e.g., “unreadable text”). 6. Objects * Include at least 10 objects if the environment reasonably contains them. * Objects must match the low-income context (no luxury brands, no premium gear). 7. Uncertainty handling * When information is unclear, make a reasonable assumption. * Reflect uncertainty using lower confidence values in the confidence fields. ### Final instruction Generate a complete JSON scene specification that represents: “This place could realistically exist in the home of a low-income Brazilian household.” Return ONLY the JSON. No explanations. No markdown. No extra text.
+- Prompt de Carrosel : Use the uploaded image as the ONLY identity reference.
 
-- Prompt de 
+Generate ONE completely new shot from the same photoshoot. Randomize the pose, facial expression, gaze direction, head tilt, body orientation, arm position, hand placement, camera angle, framing, and crop every time this prompt is used.
+
+STRICT RULES:
+Same person.,
+Same face.,
+Same body.,
+Same hairstyle.,
+Same outfit.,
+Same accessories.,
+Same background.,
+Same location.,
+Same lighting.,
+Same overall aesthetic.,
+
+Only change:
+Pose,
+Facial expression,
+Camera angle,
+Composition,
+Framing,
+
+The result should resemble a high-quality Instagram influencer carousel photo, looking candid, stylish, natural, and professionally photographed. It must appear as another image captured during the same photoshoot, without changing the person's identity or surroundings.
